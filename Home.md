@@ -39,8 +39,8 @@ See [iOS Human Interface Guidelines](https://developer.apple.com/library/ios/doc
 
 ### Xcode Overview
 See [Xcode Overview](https://developer.apple.com/library/ios/documentation/ToolsLanguages/Conceptual/Xcode_Overview/index.html#//apple_ref/doc/uid/TP40010215)
-refer to [Best Wishes for a 2015](http://www.xmcgraw.com/20-essential-tools-and-libraries-for-ios-developers/)
-refer to [75 Essential Tools for iOS Developers](http://benscheirman.com/2013/08/the-ios-developers-toolbelt/)
+* [Best Wishes for a 2015](http://www.xmcgraw.com/20-essential-tools-and-libraries-for-ios-developers/)
+* [75 Essential Tools for iOS Developers](http://benscheirman.com/2013/08/the-ios-developers-toolbelt/)
 
 ### iOS Developer Library
 Search keywords [iOS Developer Library](https://developer.apple.com/library/ios/navigation/)
