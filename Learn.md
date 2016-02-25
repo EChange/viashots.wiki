@@ -25,3 +25,6 @@ See [Xcode Overview](https://developer.apple.com/library/ios/documentation/Tools
 
 ### iOS Developer Library
 Search keywords [iOS Developer Library](https://developer.apple.com/library/ios/navigation/)
+
+### UIKit Framework Reference
+See [UIKit Framework Reference](https://developer.apple.com/library/prerelease/ios/documentation/UIKit/Reference/UIKit_Framework/index.html#//apple_ref/doc/uid/TP40006955)
