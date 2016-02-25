@@ -1,1 +1,20 @@
-Welcome to the viashots wiki!
+Sift Language
+Swift 2.0 takes the advanced object-oriented Swift programming language and extends it:
+
+* Error handling. Throw, catch, manage, and handle errors in Swift. Interoperate seamlessly with NSError.
+* Availability. Adopt new APIs while still deploying back to older OS versions, with compile-time errors to catch situations when you’ve used an API that isn’t available on the deployment target.
+* Protocol extensions. Add methods and properties to any class that conforms to a protocol. Reuse more of your code.
+* Testability. Write tests of Swift 2.0 frameworks and apps with access to all your public and internal routines.
+Swift 1.2 to 2.0 migrator. Efficiently upgrade your existing Swift source code to take advantage of Swift 2.0.
+See [Swift Language](https://developer.apple.com/library/prerelease/ios/documentation/Swift/Conceptual/Swift_Programming_Language/index.html#//apple_ref/doc/uid/TP40014097-CH3-ID0).
+
+Playgrounds
+With Swift 2.0, you can document how to use an API or demonstrate a concept more effectively.
+* Rich-text comments. Explain what is going on in the Swift code with a simple markdown-like syntax.
+* Inline results. Show your code’s results directly below the code that produces them for more effective display.
+* Resources. Easily add resources like images to your playground using the project navigator.
+* Auxiliary sources. Move supporting code out of a playground to help you keep the message of the playground clear. Auxiliary sources are compiled so they execute more quickly.
+* Pages. Bundle related concepts together with multiple, targeted pages that let you thread a narrative together.
+See [Learn the Essentials of Swift](https://developer.apple.com/library/ios/referencelibrary/GettingStarted/DevelopiOSAppsSwift/Lesson1.html#//apple_ref/doc/uid/TP40015214-CH3-SW1)
+Step 1. refer to [iOS Human Interface Guidelines](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/index.html#//apple_ref/doc/uid/TP40006556)
+Step 2. refer to [Xcode Overview](https://developer.apple.com/library/ios/documentation/ToolsLanguages/Conceptual/Xcode_Overview/index.html#//apple_ref/doc/uid/TP40010215)
