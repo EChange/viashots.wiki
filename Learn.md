@@ -35,6 +35,7 @@ Search keywords [iOS Developer Library](https://developer.apple.com/library/ios/
 http://www.raywenderlich.com/
 
 ### Blog
+http://www.cnblogs.com/kenshincui/
 http://www.devtalking.com/archives/
 http://blog.yetanotherjosh.com/
 http://onevcat.com/#blog
