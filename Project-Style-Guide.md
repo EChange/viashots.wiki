@@ -6,7 +6,7 @@ Our overarching goals are conciseness, readability, and simplicity.
 Writing Objective-C? Check out our [Objective-C Style Guide](https://github.com/raywenderlich/objective-c-style-guide) too.
 ###Table of Contents
 ###credits 
-https://github.com/raywenderlich/swift-style-guide
-https://github.com/github/swift-style-guide
+* https://github.com/raywenderlich/swift-style-guide
+* https://github.com/github/swift-style-guide
 
 ###Project architecture Guide
