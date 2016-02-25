@@ -40,12 +40,23 @@ Human interface guidelines (HIG) are software development documents which offer 
 
 ### Xcode Overview
 See [Xcode Overview](https://developer.apple.com/library/ios/documentation/ToolsLanguages/Conceptual/Xcode_Overview/index.html#//apple_ref/doc/uid/TP40010215)
+* [Architectures设置](http://git.devzeng.com/blog/ios-xcode-architectures-config.html)
+* [Architectures和Valid Architectures](http://foggry.com/blog/2014/05/09/xcodeshe-zhi-xiang-zhi-architectureshe-valid-architectures/)
+* [About 64-Bit Cocoa Touch Apps](https://developer.apple.com/library/ios/documentation/General/Conceptual/CocoaTouch64BitGuide/Introduction/Introduction.html)
 * [Best Wishes for a 2015](http://www.xmcgraw.com/20-essential-tools-and-libraries-for-ios-developers/)
 * [75 Essential Tools for iOS Developers](http://benscheirman.com/2013/08/the-ios-developers-toolbelt/)
 
 ### iOS Developer Library
 Search keywords [iOS Developer Library](https://developer.apple.com/library/ios/navigation/)
 
+### iOS Framework
+How to create, develop, and distribute iOS Static Frameworks quickly and efficiently.
+See [iOS Frameworks](https://developer.apple.com/library/ios/documentation/Miscellaneous/Conceptual/iPhoneOSTechOverview/iPhoneOSFrameworks/iPhoneOSFrameworks.html)
+* [How to create, develop, and distribute iOS Static Frameworks quickly and efficiently](https://github.com/jverkoey/iOS-Framework)
+* [Xcode 6制作动态及静态Framework](http://www.cocoachina.com/ios/20141126/10322.html)
+* [Creating your first iOS Framework](https://robots.thoughtbot.com/creating-your-first-ios-framework)
+* [How to Create a Framework for iOS](http://www.raywenderlich.com/65964/create-a-framework-for-ios)
+* [creating-a-static-library-in-ios-tutorial](http://www.raywenderlich.com/41377/creating-a-static-library-in-ios-tutorial)
 ### WebSite
 http://www.raywenderlich.com/
 
