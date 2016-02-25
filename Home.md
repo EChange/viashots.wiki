@@ -18,7 +18,8 @@ With Swift 2.0, you can document how to use an API or demonstrate a concept more
 See [Learn the Essentials of Swift](https://developer.apple.com/library/ios/referencelibrary/GettingStarted/DevelopiOSAppsSwift/Lesson1.html#//apple_ref/doc/uid/TP40015214-CH3-SW1)
 
 ### iOS Human Interface Guidelines
-See [iOS Human Interface Guidelines](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/index.html#//apple_ref/doc/uid/TP40006556)
+Human interface guidelines (HIG) are software development documents which offer application developers a set of recommendations.
+* See [iOS Human Interface Guidelines](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/index.html#//apple_ref/doc/uid/TP40006556)
 
 ### UIKit Framework Reference
 ****************Controller****************
@@ -61,4 +62,3 @@ http://www.henishuo.com/ios-dev-resources/
 http://www.cocoachina.com/swift/20150126/11016.html
 https://github.com/Tim9Liu9/TimLiu-iOS
 https://github.com/vsouza/awesome-ios
-
