@@ -20,11 +20,20 @@ See [Learn the Essentials of Swift](https://developer.apple.com/library/ios/refe
 ### iOS Human Interface Guidelines
 See [iOS Human Interface Guidelines](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/index.html#//apple_ref/doc/uid/TP40006556)
 
+### UIKit Framework Reference
+See [UIKit Framework Reference](https://developer.apple.com/library/prerelease/ios/documentation/UIKit/Reference/UIKit_Framework/index.html#//apple_ref/doc/uid/TP40006955)
+
 ### Xcode Overview
 See [Xcode Overview](https://developer.apple.com/library/ios/documentation/ToolsLanguages/Conceptual/Xcode_Overview/index.html#//apple_ref/doc/uid/TP40010215)
+refer to [Best Wishes for a 2015](http://www.xmcgraw.com/20-essential-tools-and-libraries-for-ios-developers/)
+refer to [75 Essential Tools for iOS Developers](http://benscheirman.com/2013/08/the-ios-developers-toolbelt/)
 
 ### iOS Developer Library
 Search keywords [iOS Developer Library](https://developer.apple.com/library/ios/navigation/)
 
-### UIKit Framework Reference
-See [UIKit Framework Reference](https://developer.apple.com/library/prerelease/ios/documentation/UIKit/Reference/UIKit_Framework/index.html#//apple_ref/doc/uid/TP40006955)
+### WebSite
+http://www.raywenderlich.com/
+
+### Blog
+http://www.devtalking.com/archives/
+
