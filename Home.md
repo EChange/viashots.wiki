@@ -45,6 +45,8 @@ See [Xcode Overview](https://developer.apple.com/library/ios/documentation/Tools
 * [About 64-Bit Cocoa Touch Apps](https://developer.apple.com/library/ios/documentation/General/Conceptual/CocoaTouch64BitGuide/Introduction/Introduction.html)
 * [Best Wishes for a 2015](http://www.xmcgraw.com/20-essential-tools-and-libraries-for-ios-developers/)
 * [75 Essential Tools for iOS Developers](http://benscheirman.com/2013/08/the-ios-developers-toolbelt/)
+* 比较常用的第三方插件如下
+    * [Alcatraz](http://www.jianshu.com/p/00410d75b83f)是一个帮你管理Xcode插件、模版以及颜色配置的工具。它可以直接集成到Xcode的图形界面中，让你感觉就像在使用Xcode自带的功能一样。
 
 ### iOS Developer Library
 Search keywords [iOS Developer Library](https://developer.apple.com/library/ios/navigation/)
