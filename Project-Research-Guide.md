@@ -12,5 +12,19 @@ According to currently UI design research report as follows.
 * [ESTabBarController](https://github.com/ezescaruli/ESTabBarController)
 
 ###Custom Page scroll View
-* []()
-* []()
+* [PagingMenuController](https://github.com/kitasuke/PagingMenuController)
+* [DMPagerViewController](https://github.com/malcommac/DMPagerViewController)
+* [TYSlidePageScrollView](https://github.com/12207480/TYSlidePageScrollView)
+* [SwiftPages](https://github.com/GabrielAlva/SwiftPages)
+* [ZTPageController](https://github.com/IOStao/ZTPageController)
+* [XLPagerTabStrip](https://github.com/xmartlabs/XLPagerTabStrip)
+* [XHTwitterPaggingViewer](https://github.com/xhzengAIB/XHTwitterPaggingViewer)
+* [WMPageController](https://github.com/wangmchn/WMPageController)
+
+### Custom Banner scroll View
+* [SDCycleScrollView](https://github.com/gsdios/SDCycleScrollView)
+* [DARecycledScrollView](https://github.com/daria-kopaliani/DARecycledScrollView)
+* [JCTiledScrollView](https://github.com/jessedc/JCTiledScrollView)
+
+### Custom Parallax View controller
+* [SAParallaxViewControllerSwift](https://github.com/szk-atmosphere/SAParallaxViewControllerSwift)
