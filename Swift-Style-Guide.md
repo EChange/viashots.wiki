@@ -9,6 +9,7 @@ Writing Objective-C? Check out our [Objective-C Style Guide](https://github.com/
 ###Naming
 
 ###Credits 
-* https://github.com/raywenderlich/swift-style-guide
-* https://github.com/github/swift-style-guide
-
+* [apple provider](https://swift.org/)
+* [Swift 官方 API 设计准则](http://www.jianshu.com/p/b69d9b615ee5)
+* [raywenderlich Provider](https://github.com/raywenderlich/swift-style-guide)
+* [github Provider](https://github.com/github/swift-style-guide)
