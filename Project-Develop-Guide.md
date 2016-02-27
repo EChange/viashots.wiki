@@ -24,9 +24,6 @@ To keep all those hundreds of source files from ending up in the same directory,
 
      >application domain models and entities,core data models too
 
-        * Common
-        * Biz-Category
-* Services
     * Common
     * Biz-Category
 * Resources
@@ -72,6 +69,9 @@ To keep all those hundreds of source files from ending up in the same directory,
             * xxxBaseViewController
             * xxxTableViewController
         * Views
+        * Services
+            * Common
+            * Biz-Category
 
 ###Credits 
 * [iOS Good Practices](https://github.com/futurice/ios-good-practices)
