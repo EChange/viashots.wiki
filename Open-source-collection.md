@@ -7,6 +7,7 @@ Tutorial examples collection
 * http://www.cocoachina.com/swift/20150126/11016.html
 * https://github.com/Tim9Liu9/TimLiu-iOS
 * https://github.com/vsouza/awesome-ios
+* [Swift 开源项目精选](https://github.com/ipader/SwiftGuide/blob/master/Featured.md)
 
 ### WebSite
 http://www.raywenderlich.com/
