@@ -21,7 +21,9 @@ To keep all those hundreds of source files from ending up in the same directory,
     * Common
     * Biz-Category
 * Models
+
      >application domain models and entities,core data models too
+
         * Common
         * Biz-Category
 * Services
