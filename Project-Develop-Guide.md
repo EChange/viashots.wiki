@@ -56,6 +56,7 @@ To keep all those hundreds of source files from ending up in the same directory,
 
         * Networking
         * Caching
+        * FacebookSDK
         * Stores
             * SQLit
             * Core Data
