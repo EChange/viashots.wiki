@@ -66,6 +66,8 @@ To keep all those hundreds of source files from ending up in the same directory,
      >specific application classess like helpers, base classes,etc.
 
         * Extensions
+            * StringExtensions
+            * UIColorTextensions
         * Controllers
             * xxxTabbarController
             * xxxBaseViewController
