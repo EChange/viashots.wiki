@@ -7,9 +7,9 @@ Project Structure
 To keep all those hundreds of source files from ending up in the same directory, it's a good idea to set up some folder structure depending on your architecture. For instance, you can use the following:
 * Application 
   
-  >specific application related stuff like AppDelegate, .plist etc
+  >specific application related stuff like AppDelegate, .Constant etc
   > - XXXXAppDelegate.swift
-  > - XXXX-Info.plist
+  > - Constant.swift
   > - etc
 * Controllers
 
