@@ -31,4 +31,4 @@ According to currently UI design research report as follows.
 
 ### Image Label View
 * [EBPhotoPages](https://github.com/EddyBorja/EBPhotoPages)
-* [LBTagView](https://github.com/lovels/LBTagView)
+* [LBTagView](https://github.com/lovels/LBTagView) [refer to logic](http://luobbe.com/lbtagview/)
