@@ -1,6 +1,6 @@
 Tutorial examples collection
 ==============================
-### Open source 
+### Open source coolection
 * [awesome-swift](https://github.com/uhub/awesome-swift)
 * http://www.iosappx.com/code/4242/
 * http://www.henishuo.com/ios-dev-resources/
@@ -9,6 +9,7 @@ Tutorial examples collection
 * https://github.com/vsouza/awesome-ios
 * [Swift 开源项目精选](https://github.com/ipader/SwiftGuide/blob/master/Featured.md)
 * [open-source-ios-apps](https://github.com/engjasonp/open-source-ios-apps)
+* [Star Github share](http://www.hmttommy.com/2015/10/12/Star-Github-share/)
 
 ### Open source app
 * [Yep](https://github.com/CatchChat/Yep)
