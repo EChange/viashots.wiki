@@ -9,6 +9,13 @@ Tutorial examples collection
 * https://github.com/vsouza/awesome-ios
 * [Swift 开源项目精选](https://github.com/ipader/SwiftGuide/blob/master/Featured.md)
 * [open-source-ios-apps](https://github.com/engjasonp/open-source-ios-apps)
+
+### Open source app
+* [Yep](https://github.com/CatchChat/Yep)
+* [Furni](https://github.com/twitterdev/furni-ios)
+* [SXNews](https://github.com/dsxNiubility/SXNews)
+* [高仿城觅项目](https://github.com/ZhongTaoTian/WNXHuntForCity)
+
 ### WebSite
 * [Tutorials for developers](http://www.raywenderlich.com/)
 * [Swift 文章精选](https://github.com/ipader/SwiftGuide/blob/master/Featured-Articles.md)
