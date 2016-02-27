@@ -29,6 +29,10 @@ To keep all those hundreds of source files from ending up in the same directory,
 
     * Common
     * Biz-Category
+* Services
+    * Common
+    * Biz-Category
+    * Crash Logs
 * Resources
 
   >assets like images, fonts, sounds,videos,strings,etc
@@ -70,10 +74,6 @@ To keep all those hundreds of source files from ending up in the same directory,
         * Extensions
             * StringExtensions
             * UIColorTextensions
-        * Services
-            * Common
-            * Biz-Category
-            * Crash Logs
 
 ###Credits 
 * [iOS Good Practices](https://github.com/futurice/ios-good-practices)
