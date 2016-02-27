@@ -10,7 +10,8 @@ Tutorial examples collection
 * [Swift 开源项目精选](https://github.com/ipader/SwiftGuide/blob/master/Featured.md)
 
 ### WebSite
-http://www.raywenderlich.com/
+* [Tutorials for developers](http://www.raywenderlich.com/)
+* [Swift 文章精选](https://github.com/ipader/SwiftGuide/blob/master/Featured-Articles.md)
 
 ### Blog
 http://www.cnblogs.com/kenshincui/
