@@ -67,3 +67,4 @@ See [iOS Frameworks](https://developer.apple.com/library/ios/documentation/Misce
 
 ###Credits
 * [Swift 语言指南](http://dev.swiftguide.cn/)
+* [CodePath iOS Guides](https://guides.codepath.com/ios)
