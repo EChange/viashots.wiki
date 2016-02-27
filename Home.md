@@ -7,13 +7,7 @@ Swift is a new programming language for iOS, OS X, watchOS, and tvOS apps that b
 * [在线版（中文](http://wiki.jikexueyuan.com/project/swift/)
 
 ### Playgrounds
-With Swift 2.0, you can document how to use an API or demonstrate a concept more effectively.
-* Rich-text comments. Explain what is going on in the Swift code with a simple markdown-like syntax.
-* Inline results. Show your code’s results directly below the code that produces them for more effective display.
-* Resources. Easily add resources like images to your playground using the project navigator.
-* Auxiliary sources. Move supporting code out of a playground to help you keep the message of the playground clear. Auxiliary sources are compiled so they execute more quickly.
-* Pages. Bundle related concepts together with multiple, targeted pages that let you thread a narrative together.
-See [Learn the Essentials of Swift](https://developer.apple.com/library/ios/referencelibrary/GettingStarted/DevelopiOSAppsSwift/Lesson1.html#//apple_ref/doc/uid/TP40015214-CH3-SW1)
+* See [Learn the Essentials of Swift](https://developer.apple.com/library/ios/referencelibrary/GettingStarted/DevelopiOSAppsSwift/Lesson1.html#//apple_ref/doc/uid/TP40015214-CH3-SW1)
 
 ### iOS Human Interface Guidelines
 Human interface guidelines (HIG) are software development documents which offer application developers a set of recommendations.
@@ -70,3 +64,4 @@ See [iOS Frameworks](https://developer.apple.com/library/ios/documentation/Misce
 * [Creating your first iOS Framework](https://robots.thoughtbot.com/creating-your-first-ios-framework)
 * [How to Create a Framework for iOS](http://www.raywenderlich.com/65964/create-a-framework-for-ios)
 * [creating-a-static-library-in-ios-tutorial](http://www.raywenderlich.com/41377/creating-a-static-library-in-ios-tutorial)
+
