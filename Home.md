@@ -58,6 +58,11 @@ See [Xcode Overview](https://developer.apple.com/library/ios/documentation/Tools
 ### iOS Developer Library
 Search keywords [iOS Developer Library](https://developer.apple.com/library/ios/navigation/)
 
+### IOS Application Lifecycle
+* [App Programming Guide for iOS](https://developer.apple.com/library/ios/documentation/iPhone/Conceptual/iPhoneOSProgrammingGuide/TheAppLifeCycle/TheAppLifeCycle.html)
+* [iOS应用程序的生命周期](http://www.jianshu.com/p/aa50e5350852)
+* [深入理解RunLoop](http://blog.ibireme.com/2015/05/18/runloop/)
+
 ### iOS Framework
 How to create, develop, and distribute iOS Static Frameworks quickly and efficiently.
 See [iOS Frameworks](https://developer.apple.com/library/ios/documentation/Miscellaneous/Conceptual/iPhoneOSTechOverview/iPhoneOSFrameworks/iPhoneOSFrameworks.html)
