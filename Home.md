@@ -1,13 +1,10 @@
 Swift Language
 ================
-Swift 2.0 takes the advanced object-oriented Swift programming language and extends it:
-
-* Error handling. Throw, catch, manage, and handle errors in Swift. Interoperate seamlessly with NSError.
-* Availability. Adopt new APIs while still deploying back to older OS versions, with compile-time errors to catch situations when you’ve used an API that isn’t available on the deployment target.
-* Protocol extensions. Add methods and properties to any class that conforms to a protocol. Reuse more of your code.
-* Testability. Write tests of Swift 2.0 frameworks and apps with access to all your public and internal routines.
-Swift 1.2 to 2.0 migrator. Efficiently upgrade your existing Swift source code to take advantage of Swift 2.0.
-See [Swift Language](https://developer.apple.com/library/prerelease/ios/documentation/Swift/Conceptual/Swift_Programming_Language/index.html#//apple_ref/doc/uid/TP40014097-CH3-ID0).
+Swift is a new programming language for iOS, OS X, watchOS, and tvOS apps that builds on the best of C and Objective-C, without the constraints of C compatibility. Swift adopts safe programming patterns and adds modern features to make programming easier, more flexible, and more fun. Swift’s clean slate, backed by the mature and much-loved Cocoa and Cocoa Touch frameworks, is an opportunity to reimagine how software development works.
+* [Swift Overview](https://developer.apple.com/swift/)
+* [Swift Language](https://developer.apple.com/library/prerelease/ios/documentation/Swift/Conceptual/Swift_Programming_Language/index.html#//apple_ref/doc/uid/TP40014097-CH3-ID0)
+* [Using Swift with Cocoa and Objective-C](https://developer.apple.com/library/prerelease/ios/documentation/Swift/Conceptual/BuildingCocoaApps/index.html#//apple_ref/doc/uid/TP40014216)
+* [在线版（中文](http://wiki.jikexueyuan.com/project/swift/)
 
 ### Playgrounds
 With Swift 2.0, you can document how to use an API or demonstrate a concept more effectively.
