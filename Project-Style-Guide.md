@@ -5,6 +5,8 @@ This style guide is different from others you may see, because the focus is cent
 Our overarching goals are conciseness, readability, and simplicity.
 
 Writing Objective-C? Check out our [Objective-C Style Guide](https://github.com/raywenderlich/objective-c-style-guide) too.
+###Coding Style
+###Naming
 
 ###Credits 
 * https://github.com/raywenderlich/swift-style-guide
