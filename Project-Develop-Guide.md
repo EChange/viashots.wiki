@@ -63,7 +63,7 @@ To keep all those hundreds of source files from ending up in the same directory,
         * Stores
             * SQLit
             * Core Data
-    * XXXFramework 
+    * XXXFramework
 
      >specific application classess like helpers, base classes,etc.
 
