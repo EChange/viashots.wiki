@@ -65,3 +65,5 @@ See [iOS Frameworks](https://developer.apple.com/library/ios/documentation/Misce
 * [How to Create a Framework for iOS](http://www.raywenderlich.com/65964/create-a-framework-for-ios)
 * [creating-a-static-library-in-ios-tutorial](http://www.raywenderlich.com/41377/creating-a-static-library-in-ios-tutorial)
 
+###Credits
+* [SwiftGuide](https://github.com/ipader/SwiftGuide)
