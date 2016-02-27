@@ -66,4 +66,4 @@ See [iOS Frameworks](https://developer.apple.com/library/ios/documentation/Misce
 * [creating-a-static-library-in-ios-tutorial](http://www.raywenderlich.com/41377/creating-a-static-library-in-ios-tutorial)
 
 ###Credits
-* [SwiftGuide](https://github.com/ipader/SwiftGuide)
+* [Swift 语言指南](http://dev.swiftguide.cn/)
