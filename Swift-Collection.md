@@ -17,6 +17,7 @@ Tutorial examples collection
 * [高仿城觅项目](https://github.com/ZhongTaoTian/WNXHuntForCity)
 * [DSLolita](https://github.com/sam408130/DSLolita)
 * [eidolon](https://github.com/artsy/eidolon)
+* [IBAnimatable](https://github.com/JakeLin/IBAnimatable)
 
 ### WebSite
 * [Tutorials for developers](http://www.raywenderlich.com/)
