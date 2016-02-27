@@ -16,7 +16,7 @@ Tutorial examples collection
 * [SXNews](https://github.com/dsxNiubility/SXNews)
 * [高仿城觅项目](https://github.com/ZhongTaoTian/WNXHuntForCity)
 * [DSLolita](https://github.com/sam408130/DSLolita)
-
+* [eidolon](https://github.com/artsy/eidolon)
 
 ### WebSite
 * [Tutorials for developers](http://www.raywenderlich.com/)
