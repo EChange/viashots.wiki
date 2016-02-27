@@ -28,3 +28,7 @@ According to currently UI design research report as follows.
 
 ### Custom Parallax View controller
 * [SAParallaxViewControllerSwift](https://github.com/szk-atmosphere/SAParallaxViewControllerSwift)
+
+### Image Label View
+* [EBPhotoPages](https://github.com/EddyBorja/EBPhotoPages)
+* []()
