@@ -11,7 +11,7 @@ To keep all those hundreds of source files from ending up in the same directory,
   > - XXXXAppDelegate.swift
   > - Constant.swift
   > - etc
-* Controllers
+* ViewControllers
 
  >view controller stuff
 
