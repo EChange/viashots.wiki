@@ -16,6 +16,7 @@ To keep all those hundreds of source files from ending up in the same directory,
  >view controller stuff
 
     * Common
+       * xxxBaseViewController
     * Biz-Category
 * Views
     * Common
@@ -67,11 +68,6 @@ To keep all those hundreds of source files from ending up in the same directory,
         * Extensions
             * StringExtensions
             * UIColorTextensions
-        * Controllers
-            * xxxTabbarController
-            * xxxBaseViewController
-            * xxxTableViewController
-        * Views
         * Services
             * Common
             * Biz-Category
