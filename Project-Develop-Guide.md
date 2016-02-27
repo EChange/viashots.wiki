@@ -78,6 +78,9 @@ Project vendors
 ### Networking
 * [Alamofire](https://github.com/Alamofire/Alamofire)
 
+### Serialization
+* [SwiftyJSON](https://github.com/SwiftyJSON/SwiftyJSON)
+
 Credits 
 ------------
 * [iOS Good Practices](https://github.com/futurice/ios-good-practices)
