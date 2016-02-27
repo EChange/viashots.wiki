@@ -1,4 +1,4 @@
-### Project architecture Guide
+### Project Architecture Guide
 * Application   
   `specific application related stuff like AppDelegate, .plist etc`
     * XXXXAppDelegate.swift
