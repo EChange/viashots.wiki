@@ -1,12 +1,11 @@
 ### Project architecture Guide
 * Application   
-  _specific application related stuff like AppDelegate, .plist etc_
-
+  `specific application related stuff like AppDelegate, .plist etc`
     * XXXXAppDelegate.swift
     * XXXX-Info.plist
     * etc
 * Controllers
-   _view controller stuff_
+   `view controller stuff`
     * Common
     * Biz-Category
 * Views
@@ -14,12 +13,14 @@
     * Biz-Category
 * Services
     * Entities
-     _application domain models and entities,core data models too_
+     `application domain models and entities,core data models too`
         * Common
         * Biz-Category
-    * 
+    * Services
+        * Common
+        * Biz-Category
 * Resources
-  _assets like images, fonts, sounds,videos,strings,etc_
+  `assets like images, fonts, sounds,videos,strings,etc`
     * Data
     * Images
     _if app support multiple themes, please create a hierarchy_
@@ -35,11 +36,11 @@
     * Localizations
 * Framework
     * Vendors
-      _third part libraries and frameworks_
+      `third part libraries and frameworks`
         * Network
         * Cache
         * SQLit
-    * XXXFramework _specific application classess like helpers, base classes,etc._
+    * XXXFramework `specific application classess like helpers, base classes,etc.`
         * Extensions
         * Controllers
             * xxxTabbarController
