@@ -53,6 +53,7 @@ To keep all those hundreds of source files from ending up in the same directory,
 
     >Keep all user strings in localization files right from the beginning. This is good not only for translations, but also for finding user-facing text quickly. You can add a launch argument to your build scheme to launch the app in a certain language, e.g. such as: AppleLanguages (Finnish)
 
+* Storyboards
 * Frameworks
     * Vendors
       >third part libraries and frameworks
