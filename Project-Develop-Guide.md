@@ -54,9 +54,11 @@ To keep all those hundreds of source files from ending up in the same directory,
 
       >third part libraries and frameworks
 
-        * Network
-        * Cache
-        * SQLit
+        * Networking
+        * Caching
+        * Stores
+            * SQLit
+            * Core Data
     * XXXFramework 
 
      >specific application classess like helpers, base classes,etc.
@@ -72,6 +74,7 @@ To keep all those hundreds of source files from ending up in the same directory,
         * Services
             * Common
             * Biz-Category
+            * Crash Logs
 
 ###Credits 
 * [iOS Good Practices](https://github.com/futurice/ios-good-practices)
