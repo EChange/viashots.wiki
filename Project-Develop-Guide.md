@@ -17,9 +17,11 @@ To keep all those hundreds of source files from ending up in the same directory,
 
     * Common
        * xxxBaseViewController
+    * Extensions
     * Biz-Category
 * Views
     * Common
+    * Extensions
     * Biz-Category
 * Models
 
