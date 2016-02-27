@@ -1,4 +1,5 @@
-### Swift Language
+Swift Language
+================
 Swift 2.0 takes the advanced object-oriented Swift programming language and extends it:
 
 * Error handling. Throw, catch, manage, and handle errors in Swift. Interoperate seamlessly with NSError.
