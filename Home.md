@@ -18,6 +18,8 @@ See [Learn the Essentials of Swift](https://developer.apple.com/library/ios/refe
 ### iOS Human Interface Guidelines
 Human interface guidelines (HIG) are software development documents which offer application developers a set of recommendations.
 * See [iOS Human Interface Guidelines](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/index.html#//apple_ref/doc/uid/TP40006556)
+* [iOS 9人机界面指南(一)：UI设计基础](http://isux.tencent.com/ios9-guideline-ch1.html)
+* [iOS 9人机界面指南(二)：设计策略](http://isux.tencent.com/ios9-guideline-ch2.html)
 
 ### UIKit Framework Reference
 ****************Controller****************
