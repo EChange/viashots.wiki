@@ -19,6 +19,10 @@ Tutorial examples collection
 * [DSLolita](https://github.com/sam408130/DSLolita)
 * [eidolon](https://github.com/artsy/eidolon)
 * [IBAnimatable](https://github.com/JakeLin/IBAnimatable)
+* [Coding.net客户端](https://coding.net/u/coding/p/Coding-iOS/git)
+* [高仿美团iOS版](https://github.com/lookingstars/meituan)
+* [高仿一元云购IOS应用](https://github.com/JxbSir/YiYuanYunGou)
+* [nuomi](https://github.com/lookingstars/nuomi/tree/master/nuomi)
 
 ### WebSite
 * [Tutorials for developers](http://www.raywenderlich.com/)
