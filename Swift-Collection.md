@@ -34,3 +34,4 @@ http://petersteinberger.com/
 
 ### Article 
 * [generic-tableviewcells](http://swift.gg/2016/01/27/generic-tableviewcells/)
+* [protocol-oriented-segue-identifiers-swift](http://swift.gg/2016/02/01/protocol-oriented-segue-identifiers-swift/)
