@@ -10,6 +10,7 @@ According to currently UI design research report as follows.
 * [ESTabBarController](https://github.com/ezescaruli/ESTabBarController)
 * [RDVTabBarController](https://github.com/robbdimitrov/RDVTabBarController)
 * [RAMAnimatedTabBarController](https://github.com/Ramotion/animated-tab-bar)
+* [CYLTabBarController](https://github.com/ChenYilong/CYLTabBarController)
 
 ###Custom Page scroll View
 * [PagingMenuController](https://github.com/kitasuke/PagingMenuController)
