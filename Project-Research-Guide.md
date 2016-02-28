@@ -10,6 +10,7 @@ According to currently UI design research report as follows.
 * [FoldingTabBar](https://github.com/Yalantis/FoldingTabBar.iOS)
 * [GGTabBar](https://github.com/Goles/GGTabBar/tree/master/GGTabBar)
 * [ESTabBarController](https://github.com/ezescaruli/ESTabBarController)
+* [RDVTabBarController](https://github.com/robbdimitrov/RDVTabBarController)
 
 ###Custom Page scroll View
 * [PagingMenuController](https://github.com/kitasuke/PagingMenuController)
@@ -33,5 +34,25 @@ According to currently UI design research report as follows.
 * [EBPhotoPages](https://github.com/EddyBorja/EBPhotoPages)
 * [LBTagView](https://github.com/lovels/LBTagView) [refer to logic](http://luobbe.com/lbtagview/)
 
+### Text Tag View
+* [SearchHistory](https://github.com/zhiwupei/SearchHistory)
+
 ### Social Framework
 * [Social Framework 以及 UIActivityViewController](http://swift.gg/2016/02/04/social-framework-introduction/)
+
+### UITableVIew 
+* [UITableViewCell height calculating](https://github.com/forkingdog/UITableView-FDTemplateLayoutCell)
+* [MJRefresh](https://github.com/CoderMJLee/MJRefresh)
+* [CBStoreHouseRefreshControl](https://github.com/coolbeet/CBStoreHouseRefreshControl)
+* [DZNEmptyDataSet](https://github.com/dzenbot/DZNEmptyDataSet)
+* [Rocket Loader Collection for iOS app](https://github.com/NghiaTranUIT/FeSpinner)
+
+### tooltip
+* [AMPopTip](https://github.com/andreamazz/AMPopTip)
+
+### Pop Menu
+* [PopMenuView](https://github.com/wwdc14/HyPopMenuView)
+
+
+### introduction View
+* [EAIntroView](https://github.com/ealeksandrov/EAIntroView)
