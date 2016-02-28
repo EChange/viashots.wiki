@@ -23,6 +23,7 @@ Tutorial examples collection
 ### WebSite
 * [Tutorials for developers](http://www.raywenderlich.com/)
 * [Swift 文章精选](https://github.com/ipader/SwiftGuide/blob/master/Featured-Articles.md)
+* [Swift 翻译组](http://swift.gg/)
 
 ### Blog
 http://www.cnblogs.com/kenshincui/
@@ -30,3 +31,6 @@ http://www.devtalking.com/archives/
 http://blog.yetanotherjosh.com/
 http://onevcat.com/#blog
 http://petersteinberger.com/
+
+### Article 
+* [generic-tableviewcells](http://swift.gg/2016/01/27/generic-tableviewcells/)
