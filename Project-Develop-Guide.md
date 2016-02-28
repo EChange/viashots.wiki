@@ -69,8 +69,8 @@ To keep all those hundreds of source files from ending up in the same directory,
      >specific application classess like helpers, base classes,etc.
 
         * Extensions
-            * StringExtensions
-            * UIColorTextensions
+            * StringxxxxExtensions.swift
+            * UIColorxxxExtensions.swift
 
 >**NOTE:**You would utilize a framework if you want to re-use code across projects, and especially if you want others to reuse your code. The advantage of a framework is that you can import it (as opposed to what most people do which is think about a previous project you used that code in, open it, find the code, copy-paste-and-adapt it into your current project.). That's perfectly fine to do if you are a solo programmer. If you are wworking on a team, that is pretty much impossible, so reusable code has to be bundled somewhere. A framework is just a bundle of reusable code that is organized and documented (hopefully).
 
