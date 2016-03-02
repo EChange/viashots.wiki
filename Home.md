@@ -66,6 +66,8 @@ See [iOS Frameworks](https://developer.apple.com/library/ios/documentation/Misce
 * [creating-a-static-library-in-ios-tutorial](http://www.raywenderlich.com/41377/creating-a-static-library-in-ios-tutorial)
 ![mind](https://cloud.githubusercontent.com/assets/2094848/13453135/94f80382-e002-11e5-9a23-913d53d30cb3.jpg)
 
+### Code Version Control
+* [Git+SoureTree](http://al1020119.github.io/blog/2015/12/28/git-plus-souretreeshi-zhan/)
 ###Credits
 * [Swift 语言指南](http://dev.swiftguide.cn/)
 * [CodePath iOS Guides](https://guides.codepath.com/ios)
