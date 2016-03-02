@@ -35,6 +35,7 @@ http://www.devtalking.com/archives/
 http://blog.yetanotherjosh.com/
 http://onevcat.com/#blog
 http://petersteinberger.com/
+http://al1020119.github.io/
 
 ### Article 
 * [generic-tableviewcells](http://swift.gg/2016/01/27/generic-tableviewcells/)
