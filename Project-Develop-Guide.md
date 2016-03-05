@@ -8,7 +8,7 @@ To keep all those hundreds of source files from ending up in the same directory,
 * Application 
   
   >specific application related stuff like AppDelegate, .Constant etc
-  > - XXXXAppDelegate.swift
+  > - AppDelegate.swift
   > - Constant.swift
   > - etc
 * ViewControllers
