@@ -28,7 +28,8 @@ Tutorial examples collection
 * [Tutorials for developers](http://www.raywenderlich.com/)
 * [Swift 文章精选](https://github.com/ipader/SwiftGuide/blob/master/Featured.md)
 * [Swift 翻译组](http://swift.gg/)
-
+* [Awesome Swift](https://github.com/matteocrippa/awesome-swift)
+* [awesome-ios](https://github.com/vsouza/awesome-ios#sthash.tHPbCRzX.dpuf)
 ### Blog
 http://www.cnblogs.com/kenshincui/
 http://www.devtalking.com/archives/
