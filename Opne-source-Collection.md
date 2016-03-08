@@ -26,7 +26,7 @@ Tutorial examples collection
 
 ### WebSite
 * [Tutorials for developers](http://www.raywenderlich.com/)
-* [Swift 文章精选](https://github.com/ipader/SwiftGuide/blob/master/Featured-Articles.md)
+* [Swift 文章精选](https://github.com/ipader/SwiftGuide/blob/master/Featured.md)
 * [Swift 翻译组](http://swift.gg/)
 
 ### Blog
