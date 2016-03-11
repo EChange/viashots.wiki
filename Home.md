@@ -75,6 +75,9 @@ See [iOS Frameworks](https://developer.apple.com/library/ios/documentation/Misce
 ### Thirty-Part Libs
 * [CocoaPods的介绍、安装、使用和原理](http://www.jianshu.com/p/3086df14ed08)
 * [用CocoaPods做iOS程序的依赖管理](http://blog.devtang.com/2014/05/25/use-cocoapod-to-manage-ios-lib-dependency/)
+* [iOS 删除已经配置的类库和移除CocoaPods](http://www.jianshu.com/p/552f21a989ba)
+* [删除已经配置的类库和移除CocoaPods](http://blog.csdn.net/jymn_chen/article/details/19213601)
+* [如何从项目中移除CocoaPods(译)](http://superdanny.link/2016/01/18/Remove-CocoaPods-from-project/)
 
 ###Credits
 * [Swift 语言指南](http://dev.swiftguide.cn/)
