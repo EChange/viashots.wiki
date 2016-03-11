@@ -72,6 +72,9 @@ See [iOS Frameworks](https://developer.apple.com/library/ios/documentation/Misce
 ### Code Version Control
 * [Git+SoureTree](http://al1020119.github.io/blog/2015/12/28/git-plus-souretreeshi-zhan/)
 
+### Thirty-Part Libs
+* [CocoaPods的介绍、安装、使用和原理](http://www.jianshu.com/p/3086df14ed08)
+* [用CocoaPods做iOS程序的依赖管理](http://blog.devtang.com/2014/05/25/use-cocoapod-to-manage-ios-lib-dependency/)
 
 ###Credits
 * [Swift 语言指南](http://dev.swiftguide.cn/)
