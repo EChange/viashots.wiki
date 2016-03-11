@@ -38,6 +38,9 @@ Human interface guidelines (HIG) are software development documents which offer 
 The file systems in OS X and iOS handle the persistent storage of data files, apps, and the files associated with the operating system itself. Therefore, the file system is one of the fundamental resources used by all processes.
 * See more [File System Programming Guide](https://developer.apple.com/library/ios/documentation/FileManagement/Conceptual/FileSystemProgrammingGuide/FileSystemOverview/FileSystemOverview.html)
 
+### AutoLayout
+* [autolayout-基础](https://www.zybuluo.com/MicroCai/note/73867#autolayout-基础)
+
 ### Xcode Overview
 See [Xcode Overview](https://developer.apple.com/library/ios/documentation/ToolsLanguages/Conceptual/Xcode_Overview/index.html#//apple_ref/doc/uid/TP40010215)
 * [Architectures设置](http://git.devzeng.com/blog/ios-xcode-architectures-config.html)
