@@ -1,6 +1,9 @@
 Height:
+======
 Converting pixels to points depends on the target iOS device. On a 1x device (iPad 1 & 2, iPhone up to 3GS), 1 UIKit point == 1 pixel. On Retina devices (iPad 3 and up, iPhone 4 and up), 1 UIKit point == 2 pixels.
+
 Font:
+========
 iOS 的 1 pt = 逻辑像素 1 px = 物理像素 1 px（非 Retina）或 2 px（Retina）
 如果你新建 Photoshop 文档时将 PPI 设定为 72，则文档中 1 pt = 1 px；如果你把 PPI 设为 144，则 1 pt = 2 px。
 
