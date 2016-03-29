@@ -79,10 +79,12 @@ See [iOS Frameworks](https://developer.apple.com/library/ios/documentation/Misce
 * [iOS 删除已经配置的类库和移除CocoaPods](http://www.jianshu.com/p/552f21a989ba)
 * [删除已经配置的类库和移除CocoaPods](http://blog.csdn.net/jymn_chen/article/details/19213601)
 * [如何从项目中移除CocoaPods(译)](http://superdanny.link/2016/01/18/Remove-CocoaPods-from-project/)
-use cocoaPods.
+
+###use cocoaPods.
 * step 1.sudo gem update --system
 * step 2.sudo gem install -n /usr/local/bin cocoapods
 * step 3.pod setup
+
 ###Credits
 * [Swift 语言指南](http://dev.swiftguide.cn/)
 * [CodePath iOS Guides](https://guides.codepath.com/ios)
