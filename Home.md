@@ -85,6 +85,14 @@ See [iOS Frameworks](https://developer.apple.com/library/ios/documentation/Misce
 * step 2.sudo gem install -n /usr/local/bin cocoapods
 * step 3.pod setup
 
+### OSX EI 10.11.5
+* Install Homebrew  
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+* brew update
+* brew install ruby
+* sudo gem update --system
+
+
 ###Credits
 * [Swift 语言指南](http://dev.swiftguide.cn/)
 * [CodePath iOS Guides](https://guides.codepath.com/ios)
